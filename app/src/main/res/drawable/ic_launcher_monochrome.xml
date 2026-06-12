@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Monochrome layer — same geometry as ic_launcher_foreground.xml.
+  System tints this with wallpaper-derived color on Android 13+ themed icons.
+  All fills/strokes use #000000 — the system replaces it with the tint at runtime.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- ── 1. Page outline (filled) ──────────────────────────────────────── -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M24,34 Q24,22 36,22 H72 Q84,22 84,34 V74 Q84,86 72,86 H36 Q24,86 24,74 Z"/>
+
+    <!-- ── 2. Header strip (cut-out effect via slightly lighter fill) ──── -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.55"
+        android:pathData="M24,34 Q24,22 36,22 H72 Q84,22 84,34 V42 H24 Z"/>
+
+    <!-- ── 3. Binding rings ──────────────────────────────────────────────── -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.0"
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:pathData="M38,18 A4,4,0,1,0,38,26 A4,4,0,1,0,38,18 Z"/>
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.0"
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:pathData="M54,18 A4,4,0,1,0,54,26 A4,4,0,1,0,54,18 Z"/>
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.0"
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:pathData="M70,18 A4,4,0,1,0,70,26 A4,4,0,1,0,70,18 Z"/>
+
+    <!-- ── 4. Row 1 — completed (filled checkbox + checkmark + line) ─────── -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.0"
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:pathData="M33,47.5 A4.5,4.5,0,1,0,33,56.5 A4.5,4.5,0,1,0,33,47.5 Z"/>
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M30.2,52 L32.5,54.5 L36.8,49"/>
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="2.5"
+        android:strokeAlpha="0.7"
+        android:strokeLineCap="round"
+        android:pathData="M39,52 L75,52"/>
+
+    <!-- ── 5. Row 2 — pending (outlined checkbox + line) ─────────────────── -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.55"
+        android:pathData="M33,59 A4,4,0,1,0,33,67 A4,4,0,1,0,33,59 Z"/>
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.5"
+        android:strokeLineCap="round"
+        android:pathData="M39,63 L70,63"/>
+
+    <!-- ── 6. Row 3 — pending faded (outlined checkbox + shorter line) ───── -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.35"
+        android:pathData="M33,70 A4,4,0,1,0,33,78 A4,4,0,1,0,33,70 Z"/>
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.35"
+        android:strokeLineCap="round"
+        android:pathData="M39,74 L62,74"/>
+
+</vector>

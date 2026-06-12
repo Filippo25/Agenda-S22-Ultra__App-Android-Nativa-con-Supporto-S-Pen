@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colori widget — tema chiaro (mirror di Color.kt light palette) -->
+<resources>
+    <!-- Sfondo: LightBackground con alpha 75% (0xBF = filtra il wallpaper) -->
+    <color name="widget_background">#BFF5F7FA</color>
+    <!-- Linea rossa verticale: RedLine -->
+    <color name="widget_row_red_line">#40E53935</color>
+    <!-- Separatore fascia mattina: SeparatorMorningLight -->
+    <color name="widget_separator_morning">#553478F6</color>
+    <!-- Separatore fascia sera: SeparatorEveningLight -->
+    <color name="widget_separator_evening">#55D4831A</color>
+    <!-- Linea sottile tra righe: SeparatorLight -->
+    <color name="widget_row_separator">#1A2D3C55</color>
+</resources>
